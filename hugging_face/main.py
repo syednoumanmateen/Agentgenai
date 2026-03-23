@@ -1,6 +1,5 @@
 from transformers import pipeline
 
-# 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 (hugging face auth token)
 pipe=pipeline("image-text-to-text",model="google/gemma-3-4b-it")
 messages=[
     {
